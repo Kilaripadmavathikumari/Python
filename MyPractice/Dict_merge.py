@@ -17,5 +17,4 @@ for k, v in d2.items():
 
 print(d1)
 
-d1.update(d2)
-print(d1)
+

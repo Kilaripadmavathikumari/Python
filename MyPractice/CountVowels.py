@@ -1,4 +1,5 @@
-'''a = "education"
+'''
+a = "education"
 c = 0
 
 for ch in a:

@@ -14,6 +14,5 @@ names=("padma","kavya","josh")
 comps=("dell","it","doctor")
 zipped=list(zip(names,comps))
 print(zipped)
-
-for (a,b) in zipped:
+for a,b in zipped:
     print(a,b) 

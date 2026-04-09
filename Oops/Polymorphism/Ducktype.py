@@ -1,11 +1,14 @@
 class Duck:
     def talk(self):
         print('duck talking')
+
     def walk(self):
         print('duck walking')
+
 class Dog:
     def talk(self):
         print('dog eat')
+        
     def walk(self):
         print('dog walk')
 

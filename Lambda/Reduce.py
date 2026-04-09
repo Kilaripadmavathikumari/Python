@@ -1,3 +1,7 @@
 from functools import reduce
-total=reduce(lambda a,b:a+b)
-print(total)
+
+nums = [1, 2, 3, 4]
+
+result = reduce(lambda a, b: a + b, nums)
+
+print(result)
